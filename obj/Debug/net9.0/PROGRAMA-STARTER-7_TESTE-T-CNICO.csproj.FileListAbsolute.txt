@@ -1,0 +1,14 @@
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\bin\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.exe
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\bin\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.deps.json
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\bin\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.runtimeconfig.json
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\bin\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.dll
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\bin\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.pdb
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.AssemblyInfoInputs.cache
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.AssemblyInfo.cs
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.csproj.CoreCompileInputs.cache
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.dll
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\refint\PROGRAMA-STARTER-7_TESTE-T-CNICO.dll
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.pdb
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\PROGRAMA-STARTER-7_TESTE-T-CNICO.genruntimeconfig.cache
+C:\Users\Andre Leandro\Desktop\PROGRAMA-STARTER-7_TESTE-T-CNICO\obj\Debug\net9.0\ref\PROGRAMA-STARTER-7_TESTE-T-CNICO.dll

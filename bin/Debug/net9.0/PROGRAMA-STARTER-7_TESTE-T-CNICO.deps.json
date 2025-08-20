@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PROGRAMA-STARTER-7_TESTE-T-CNICO/1.0.0": {
+        "runtime": {
+          "PROGRAMA-STARTER-7_TESTE-T-CNICO.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PROGRAMA-STARTER-7_TESTE-T-CNICO/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
